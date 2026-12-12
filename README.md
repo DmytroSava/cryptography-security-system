@@ -227,8 +227,3 @@ GitHub Actions. Вони включають обробку пакетів
 в каталозі reports після їх завантаження
 до репозиторію, а також у GitHub Actions.
 
-Репозиторій:
-https://github.com/Maksmasters/cryptography-security-system
-
-Автоматизовані перевірки:
-https://github.com/Maksmasters/cryptography-security-system/actions
